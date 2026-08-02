@@ -25,6 +25,8 @@ A sleek, dark-themed team section UI designed for "Nefair", a concept company ma
 
 ---
 
+<img width="1763" height="1933" alt="Screenshot_2-8-2026_153655_127 0 0 1" src="https://github.com/user-attachments/assets/639edbdd-2bd5-4830-b3ab-05e7868608dd" />
+
 ##  License
 
 This project is open-source under the [MIT License](LICENSE).
